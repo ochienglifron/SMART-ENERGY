@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Energy Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🌱 Smart Energy for the Community</h1>
+  </header>
+
+  <main>
+    <!-- Energy Stats -->
+    <section class="stats">
+      <h2>Energy Usage</h2>
+      <p id="usage">Current Usage: 0 kWh</p>
+      <p id="renewable">Renewable Contribution: 0%</p>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips">
+      <h2>Energy Saving Tips</h2>
+      <button id="showTipsBtn">Show Tips</button>
+      <ul id="tips-list" style="display:none;"></ul>
+    </section>
+
+    <!-- Community Goal -->
+    <section class="community">
+      <h2>Community Goal</h2>
+      <p id="goal">We aim to save 500 kWh this month!</p>
+      <progress id="progress" value="0" max="500"></progress>
+    </section>
+
+    <!-- Image Section -->
+    <section class="image-section">
+      <h2>Community Energy Project</h2>
+      <img src="image.png" alt="Community Solar Panels" class="energy-img">
+    </section>
+  </main>
+
+  <footer>
+    <p>Powered by Smart Energy Initiative</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
